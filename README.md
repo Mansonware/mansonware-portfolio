@@ -52,9 +52,9 @@ npm run build
 
 ## Produção
 
-Site oficial atual:
+[Portfólio oficial](https://mansonware-portfolio.mansonware-club.workers.dev)
 
-`https://mansonware-portfolio.vercel.app`
+A cada push na `main`, o Cloudflare Workers Builds executa `npm run build` e publica a pasta `out` com `npx wrangler deploy`. As prévias automáticas das demais branches estão desativadas.
 
 O nome técnico do repositório e do projeto de deploy é mantido por compatibilidade com a infraestrutura existente. A marca pública é simplesmente **Mansonware**.
 
