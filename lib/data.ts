@@ -1,5 +1,5 @@
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://mansonware.vercel.app";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://mansonware-portfolio.mansonware-club.workers.dev";
 
 export const SITE_NAME = "Mansonware";
 
