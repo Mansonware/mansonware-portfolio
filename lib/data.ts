@@ -39,17 +39,17 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
-    slug: "local-store-saas",
-    name: "Local Store",
-    category: "Vitrine digital • WhatsApp",
+    slug: "manson-cyber-lab",
+    name: "Manson Cyber Lab",
+    category: "EdTech • Cibersegurança",
     description:
-      "Vitrine comercial para lojas locais com catálogo, ofertas, busca, categorias e atendimento direto pelo WhatsApp.",
-    stack: ["Next.js", "TypeScript", "WhatsApp", "Vercel"],
+      "Plataforma de aprendizado prático em cibersegurança, com missões interativas, terminal simulado, desafios e progressão por XP.",
+    stack: ["React", "TypeScript", "TanStack", "Supabase", "Cloudflare"],
     challenge:
-      "Organizar produtos e reduzir o atrito entre descoberta e atendimento sem exigir um e-commerce completo.",
+      "Transformar conceitos de segurança em experiências práticas e acessíveis em ambientes simulados.",
     result:
-      "Demo pública em produção e base pronta para personalização rápida por cliente.",
-    demo: "https://local-store-saas.vercel.app",
+      "Plataforma publicada com trilhas de aprendizado, área do aluno e acompanhamento de progresso.",
+    demo: "https://manson-cyber-lab.mansonware-club.workers.dev",
     gradient: "from-emerald-500/30 via-emerald-500/5 to-transparent",
   },
   {
@@ -67,16 +67,17 @@ export const PROJECTS: Project[] = [
     gradient: "from-rose-500/30 via-rose-500/5 to-transparent",
   },
   {
-    slug: "whatsapp-offer-bot",
-    name: "OfferBot",
-    category: "Automação • WhatsApp",
+    slug: "magali-lanches",
+    name: "Magali Lanches",
+    category: "Food service • Automação",
     description:
-      "POC estruturada para automação de ofertas no WhatsApp com filas, persistência, recuperação e integração preparada com Evolution API.",
-    stack: ["Node.js", "TypeScript", "PostgreSQL", "Redis", "Docker"],
+      "Sistema de cardápio digital e pedidos para uma lanchonete, com checkout, integração com WhatsApp, pagamentos Pix e impressão térmica.",
+    stack: ["Next.js", "TypeScript", "PostgreSQL", "Mercado Pago", "ESC/POS"],
     challenge:
-      "Criar uma base confiável para automação de mensagens sem comprometer segurança e controle operacional.",
+      "Centralizar pedidos e reduzir o trabalho manual entre o atendimento e a preparação na cozinha.",
     result:
-      "Fluxos de simulação, recuperação e contrato de mensageria implementados com chamadas reais bloqueadas por padrão.",
+      "Projeto comercial publicado em domínio próprio, com fluxo de pedidos e integração com impressão térmica.",
+    demo: "https://magalilanches.com",
     gradient: "from-cyan-500/30 via-cyan-500/5 to-transparent",
   },
 ];
